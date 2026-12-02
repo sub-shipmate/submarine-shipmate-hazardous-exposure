@@ -17,6 +17,10 @@ Document counts in the roadmap are a December 2026 snapshot. Historical sources 
 
 
 
+## Claim preparation and common pitfalls
+
+[Read the Shipmate Claim Preparation Guide](https://sub-shipmate.github.io/submarine-shipmate-hazardous-exposure/references/claim-preparation/index.html) for evidence organization, exam preparation, decision review and a private readiness checklist.
+
 ## Start Here
 
 **Were you a U.S. submarine or submarine-tender shipmate?**
