@@ -39,3 +39,9 @@ See `NAVY_MILSPEC_MSDS_RESEARCH_PLAN.md`, `navy-period-material-spec-discovery.c
 ## PACT Act / TERA
 
 [Submarine toxic exposure and VA claim guidance](pact-tera/index.html) includes a private checklist, source links and an empty appeals research template. Selected public government PDFs are preserved in the PACT Act / TERA section; restricted or copyrighted sources remain link-only. Shipmates can create a free account at [National Academies Press](https://nap.nationalacademies.org/) and download available reports for personal review. See its source register for provenance and SHA-256 hashes.
+
+## Visual document library maintenance
+
+The historical category indexes display actual first-page previews. PACT Act / TERA uses archived first-page previews and selected publication-identification images; link-only sources without cleared images use text placeholders. National Academies previews are small, attributed identification images only; publisher permission has not been independently confirmed. Remove them if rights concerns arise. Full copyrighted reports are not mirrored.
+
+After adding an authorized archived PDF, run `python3 references/scripts/generate_document_covers.py` (requires Poppler `pdftoppm`), then `python3 references/scripts/generate_public_archive_indexes.py`. For PACT Act / TERA, update its article markup when adding a source. Run `python3 references/scripts/generate_document_covers.py --check` and the existing validation scripts before committing.

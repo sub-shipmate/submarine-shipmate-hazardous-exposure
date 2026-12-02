@@ -39,6 +39,8 @@ for p in html_files:
     t=p.read_text(encoding="utf-8",errors="replace")
     for href in re.findall(r'href=["\']([^"\']+)["\']',t,re.I): check(p,href)
 
+    for src in re.findall(r'<img\b[^>]*\bsrc=["\']([^"\']+)["\']',t,re.I): check(p,src)
+
 for p in markdown_files:
     t=p.read_text(encoding="utf-8",errors="replace")
     for href in re.findall(r'\[[^\]]*\]\(([^)\s]+)(?:\s+["\'][^"\']*["\'])?\)',t): check(p,href)

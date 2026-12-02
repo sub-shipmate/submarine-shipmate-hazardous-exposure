@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 from pathlib import Path
 import csv, html, sys
+from urllib.parse import quote
+from generate_document_covers import cover
 ROOT=Path(__file__).resolve().parents[2]
 REFS=ROOT/"references"; MANIFEST=REFS/"reference-manifest.csv"; ARCH=REFS/"public-archive"
 BASE="/submarine-shipmate-hazardous-exposure"
@@ -16,12 +18,13 @@ ANALYTICS='''<!-- Cloudflare Web Analytics --><script type="module" src="https:/
 def nav():
     return f'<nav><a href="{BASE}/index.html">Home</a><a href="{BASE}/forms/Submarine_Shipmate_Private_Reconstruction_Form.html">Private Reconstruction Form</a><a href="{BASE}/references/index.html">Research Library</a><a href="{BASE}/references/public-archive/index.html">Public Archive</a><a href="{BASE}/references/catalog-only/index.html">Catalog-Only</a></nav>'
 def shell(title,body):
-    return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}</title><style>{STYLE}</style></head><body><header><h1>{html.escape(title)}</h1>{nav()}</header>{body}<footer><hr><p class="muted"><strong>Public Reference — Information Only.</strong> Inclusion does not by itself establish individual exposure, dose, diagnosis, causation, or VA service connection.</p></footer>{ANALYTICS}</body></html>'
+    return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}</title><style>{STYLE}</style><link rel="stylesheet" href="{BASE}/assets/document-library.css"></head><body><header><h1>{html.escape(title)}</h1>{nav()}</header>{body}<footer><hr><p class="muted"><strong>Public Reference — Information Only.</strong> Inclusion does not by itself establish individual exposure, dose, diagnosis, causation, or VA service connection.</p></footer>{ANALYTICS}</body></html>'
 with MANIFEST.open(newline="",encoding="utf-8-sig") as f: rows=list(csv.DictReader(f))
 files=[r for r in rows if (r.get("archive_path") or "").strip()]
 by={k:[] for k,_ in CATS}
 for r in files:
     p=Path(r["archive_path"])
+    if p.parts[0]=="references": p=Path(*p.parts[1:])
     if len(p.parts)>=3 and p.parts[0]=="public-archive" and p.parts[1] in by: by[p.parts[1]].append(r)
 for k in by: by[k].sort(key=lambda r:((r.get("date") or ""),(r.get("title") or "").lower(),r["archive_path"]))
 cards=[]
@@ -37,9 +40,11 @@ for k,label in CATS:
         date=r.get("date") or ""; org=r.get("organization") or ""; use=r.get("research_use") or ""
         meta=" — ".join(x for x in (date,org) if x)
         detail=(f"<br><small>{html.escape(meta)}</small>" if meta else "")+(f"<br><small>{html.escape(use)}</small>" if use else "")
-        items.append(f'<li><a href="{html.escape(fn)}">{html.escape(title)}</a>{detail}</li>')
+        image=BASE+"/"+quote(cover(ROOT/r["archive_path"] if r["archive_path"].startswith("references/") else REFS/r["archive_path"]).relative_to(ROOT).as_posix())
+        href=quote(fn)
+        items.append(f'<li class="document-card"><a class="document-cover" href="{href}"><img src="{image}" alt="Open {html.escape(title,quote=True)} — first page" loading="lazy"></a><a href="{href}">{html.escape(title)}</a>{detail}</li>')
     if items:
-        content=f'<p><strong>{len(items)} preserved PDF'+("" if len(items)==1 else "s")+'.</strong></p><ul>'+"".join(items)+"</ul>"
+        content=f'<p><strong>{len(items)} preserved PDF'+("" if len(items)==1 else "s")+'.</strong></p><ul class="document-grid">'+"".join(items)+"</ul>"
     else:
         content="<p>Research in progress. No preserved PDFs are currently assigned to this category in the manifest.</p>"
     content+='<p class="warning"><strong>Evidence limitation:</strong> a document in this category is research evidence only; it does not by itself establish ship-specific use or individual exposure.</p>'

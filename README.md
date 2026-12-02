@@ -2,7 +2,16 @@
 
 Historical research and private reconstruction tools for U.S. **submarine and submarine-tender shipmates**.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/331e42c8-52f8-4f1e-87d0-fdca6b63fb78" />  
+## Where to start
+
+![Research roadmap: VA guidance, historical documents and evidence resources](assets/images/research-roadmap.png)
+
+1. [Understand PACT Act / TERA](https://sub-shipmate.github.io/submarine-shipmate-hazardous-exposure/references/pact-tera/index.html)
+2. [Explore historical exposure documents](https://sub-shipmate.github.io/submarine-shipmate-hazardous-exposure/references/public-archive/index.html)
+3. [Explore research and evidence resources](https://sub-shipmate.github.io/submarine-shipmate-hazardous-exposure/references/index.html)
+
+Document counts in the roadmap are a December 2026 snapshot. Historical sources include Navy and other government agencies.
+
 
 
 ## Start Here
@@ -44,3 +53,7 @@ Candidate material lists are research prompts, not proof of exposure.
 ## PACT Act / TERA
 
 [Submarine toxic exposure and VA claim guidance](references/pact-tera/index.html) includes a private checklist, source links and an empty appeals research template. Selected public government PDFs are preserved in the PACT Act / TERA section; restricted or copyrighted sources remain link-only. Shipmates can create a free account at [National Academies Press](https://nap.nationalacademies.org/) and download available reports for personal review. See its source register for provenance and SHA-256 hashes.
+
+## Evidence Workbench overview
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/331e42c8-52f8-4f1e-87d0-fdca6b63fb78" />
