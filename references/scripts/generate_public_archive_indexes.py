@@ -49,6 +49,7 @@ for k,label in CATS:
 research_body = (
     '<p>The research library separates documents selected for public preservation from catalog and discovery references that remain link-only or under review.</p>'
     '<div class="grid">'
+    f'<div class="card"><h2><a href="{BASE}/references/pact-tera/index.html">PACT Act / TERA</a></h2><p>VA toxic exposure guidance, claim checklist and source library.</p></div>'
     f'<div class="card"><h2><a href="{BASE}/references/public-archive/index.html">Public Research Archive</a></h2><p>Browse the <strong>{len(files)} preserved PDFs</strong>, grouped by research category.</p></div>'
     f'<div class="card"><h2><a href="{BASE}/references/catalog-only/index.html">Catalog-Only References</a></h2><p>Browse public-source leads, controlled/restricted link-only records, Navy specification discovery, and material/MSDS research registers.</p></div>'
     f'<div class="card"><h2><a href="{BASE}/forms/Submarine_Shipmate_Private_Reconstruction_Form.html">Shipmate Private Reconstruction Form</a></h2><p>The form operates locally in the browser and is not a public submission mechanism.</p></div>'

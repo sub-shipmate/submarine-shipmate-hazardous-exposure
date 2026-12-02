@@ -35,3 +35,7 @@ See `MATERIAL_SAFETY_DATA_SHEETS.md`, `materials-msds-candidates.csv`, and `mate
 ## Expanded MILSPEC / MSDS-SDS research
 
 See `NAVY_MILSPEC_MSDS_RESEARCH_PLAN.md`, `navy-period-material-spec-discovery.csv`, and `industry-msds-sds-discovery.csv` for the controlled discovery register and product-level research leads.
+
+## PACT Act / TERA
+
+[Submarine toxic exposure and VA claim guidance](pact-tera/index.html) includes a private checklist, source links and an empty appeals research template. Selected public government PDFs are preserved in the PACT Act / TERA section; restricted or copyrighted sources remain link-only. Shipmates can create a free account at [National Academies Press](https://nap.nationalacademies.org/) and download available reports for personal review. See its source register for provenance and SHA-256 hashes.

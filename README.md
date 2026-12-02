@@ -41,3 +41,6 @@ The evidence path should remain:
 
 Candidate material lists are research prompts, not proof of exposure.
 
+## PACT Act / TERA
+
+[Submarine toxic exposure and VA claim guidance](references/pact-tera/index.html) includes a private checklist, source links and an empty appeals research template. Selected public government PDFs are preserved in the PACT Act / TERA section; restricted or copyrighted sources remain link-only. Shipmates can create a free account at [National Academies Press](https://nap.nationalacademies.org/) and download available reports for personal review. See its source register for provenance and SHA-256 hashes.
