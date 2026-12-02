@@ -4,11 +4,14 @@ Historical research and private reconstruction tools for U.S. **submarine and su
 
 ## Where to start
 
-![Research roadmap: VA guidance, historical documents and evidence resources](assets/images/research-roadmap.png)
+[![Research roadmap: VA guidance, historical documents and evidence resources](assets/images/research-roadmap.png)](https://sub-shipmate.github.io/submarine-shipmate-hazardous-exposure/#research-roadmap)
+
+Click the image to open the interactive roadmap on the website.
 
 1. [Understand PACT Act / TERA](https://sub-shipmate.github.io/submarine-shipmate-hazardous-exposure/references/pact-tera/index.html)
 2. [Explore historical exposure documents](https://sub-shipmate.github.io/submarine-shipmate-hazardous-exposure/references/public-archive/index.html)
 3. [Explore research and evidence resources](https://sub-shipmate.github.io/submarine-shipmate-hazardous-exposure/references/index.html)
+4. [Search and evidence tools](https://sub-shipmate.github.io/submarine-shipmate-hazardous-exposure/references/catalog-only/index.html)
 
 Document counts in the roadmap are a December 2026 snapshot. Historical sources include Navy and other government agencies.
 
