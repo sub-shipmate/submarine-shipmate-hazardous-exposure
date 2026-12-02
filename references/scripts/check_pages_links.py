@@ -7,6 +7,7 @@ ROOT=Path(__file__).resolve().parents[2]
 import subprocess
 subprocess.run([sys.executable, str(ROOT/"references/scripts/generate_public_archive_indexes.py"), "--check"], check=True)
 subprocess.run([sys.executable, str(ROOT/"references/scripts/validate_research_csvs.py")], check=True)
+subprocess.run([sys.executable, str(ROOT/"references/scripts/validate_bva_research.py")], check=True)
 BASE="/submarine-shipmate-hazardous-exposure"
 HOST="sub-shipmate.github.io"
 bad=[]

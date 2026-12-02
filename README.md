@@ -64,3 +64,7 @@ Candidate material lists are research prompts, not proof of exposure.
 ## Evidence Workbench overview
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/331e42c8-52f8-4f1e-87d0-fdca6b63fb78" />
+
+## BVA Decisions — Lessons Learned
+
+[Search reviewed BVA appeal issues](https://sub-shipmate.github.io/submarine-shipmate-hazardous-exposure/references/bva-decisions/index.html). Local collection instructions: [BVA research workflow](references/bva-decisions/README.md).
